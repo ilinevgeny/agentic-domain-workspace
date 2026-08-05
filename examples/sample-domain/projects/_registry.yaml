@@ -1,0 +1,4 @@
+projects:
+  sample-backend:
+    description: Example backend application
+    aliases: [backend]

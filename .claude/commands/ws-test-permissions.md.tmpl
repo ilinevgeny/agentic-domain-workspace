@@ -1,0 +1,10 @@
+---
+description: Verify that framework read-only commands and configured project paths are accessible.
+---
+
+1. Read `{{FRAMEWORK_ROOT}}/projects/_registry.yaml`.
+2. List the configured project directories under `{{DOMAIN_ROOT}}`.
+3. Run `git status`, `git diff --stat`, and `git log -1` in the current project.
+4. Report commands that required unexpected approval or failed because of path configuration.
+
+Do not write or modify project files during this check.

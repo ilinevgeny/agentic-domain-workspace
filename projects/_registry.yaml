@@ -1,0 +1,4 @@
+# Project registry
+# Add projects with `make new-project p=/path/to/project` or edit this file.
+
+projects:

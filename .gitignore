@@ -1,0 +1,35 @@
+# Local task work
+tasks/*
+!tasks/.gitkeep
+
+# Local progress and plans
+features/**/progress.md
+.claude/plans/*.md
+
+# Machine-specific configuration
+workspace.env
+.claude/settings.json
+.claude/commands/ws-test-permissions.md
+*.local.md
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Generated and temporary files
+__pycache__/
+*.tmp
+*.bak
+*.tar.gz
+node_modules/
+vendor/
